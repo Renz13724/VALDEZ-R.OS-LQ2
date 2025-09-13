@@ -1,0 +1,249 @@
+C:\Users\sneyq>cd Downloads
+
+C:\Users\sneyq\Downloads>md OSA-LQ2
+
+C:\Users\sneyq\Downloads>cd OSA-LQ2
+
+C:\Users\sneyq\Downloads\OSA-LQ2>md CS3A CS3B CS3C
+
+C:\Users\sneyq\Downloads\OSA-LQ2>cd CS3A
+
+C:\Users\sneyq\Downloads\OSA-LQ2\CS3A>md Subjects Students
+
+C:\Users\sneyq\Downloads\OSA-LQ2\CS3A>cd..
+
+C:\Users\sneyq\Downloads\OSA-LQ2>cd CS3B
+
+C:\Users\sneyq\Downloads\OSA-LQ2\CS3B>md Subjects Students
+
+C:\Users\sneyq\Downloads\OSA-LQ2\CS3B>cd..
+
+C:\Users\sneyq\Downloads\OSA-LQ2>cd CS3C
+
+C:\Users\sneyq\Downloads\OSA-LQ2\CS3C>md Subjects Students
+
+C:\Users\sneyq\Downloads\OSA-LQ2\CS3C>cd..
+
+C:\Users\sneyq\Downloads\OSA-LQ2>echo "Dr. Helen Evelyn Valdez" > CS3_Adviser.txt
+
+C:\Users\sneyq\Downloads\OSA-LQ2> move CS3_Adviser.txt CS3A
+        1 file(s) moved.
+
+C:\Users\sneyq\Downloads\OSA-LQ2>copy CS3A\CS3_Adviser.txt CS3B
+        1 file(s) copied.
+
+C:\Users\sneyq\Downloads\OSA-LQ2>copy CS3A\CS3_Adviser.txt CS3C
+        1 file(s) copied.
+
+C:\Users\sneyq\Downloads\OSA-LQ2>echo Dr. Arjay Gacula > CS3B\CS3_Adviser.txt
+
+C:\Users\sneyq\Downloads\OSA-LQ2>echo Dr. Rosemarie Lee > CS3C\CS3_Adviser.txt
+
+C:\Users\sneyq\Downloads\OSA-LQ2>cd CS3A
+
+C:\Users\sneyq\Downloads\OSA-LQ2\CS3A>cd..
+
+C:\Users\sneyq\Downloads\OSA-LQ2>cd..
+
+C:\Users\sneyq\Downloads>ren OSA-LQ2 OSC-LQ2
+
+C:\Users\sneyq\Downloads>cd OSC-LQ2
+
+C:\Users\sneyq\Downloads\OSC-LQ2>cd
+C:\Users\sneyq\Downloads\OSC-LQ2
+
+C:\Users\sneyq\Downloads\OSC-LQ2>md Subjects.txt
+
+C:\Users\sneyq\Downloads\OSC-LQ2>del /Q Subjects.txt
+
+C:\Users\sneyq\Downloads\OSC-LQ2>(
+More? echo A
+More? echo
+More? echo B
+More? echo C
+More? echo Subject Code: CS 310
+More? echo Subject Title: Communications and Networks
+More? echo Subject Instructor: Dr. April S. Evangelista
+More? echo 1
+More? echo 2
+More? echo 3
+More? echo Subject Code: CS 301
+More? echo Subject Title: Operating Systems
+More? echo Subject Instructor: Cliff Owen Pascua
+More? echo X
+More? echo Y
+More? echo Z
+More? ) > Subjects.txt
+
+C:\Users\sneyq\Downloads\OSC-LQ2>notepad
+
+C:\Users\sneyq\Downloads\OSC-LQ2>move Subjects.txt CS3A\Subjects
+        1 file(s) moved.
+
+C:\Users\sneyq\Downloads\OSC-LQ2>copy CS3A\Subjects\Subjects.txt CS3B\Subjects
+        1 file(s) copied.
+
+C:\Users\sneyq\Downloads\OSC-LQ2>copy CS3A\Subjects\Subjects.txt CS3C\Subjects
+        1 file(s) copied.
+
+C:\Users\sneyq\Downloads\OSC-LQ2>(
+More? echo A
+More? echo B
+More? echo C
+More? echo Subject Code: CS 310
+More? echo Subject Title: Communications and Networks
+More? echo Subject Instructor: Rovel Harold Cabatic
+More? echo 1
+More? echo 2
+More? echo 3
+More? echo Subject Code: CS 301
+More? echo Subject Title: Operating Systems
+More? echo Subject Instructor: Cliff Owen Pascua
+More? echo X
+More? echo Y
+More? echo Z
+More? ) > CS3C\Subjects\Subjects.txt
+
+C:\Users\sneyq\Downloads\OSC-LQ2>(
+More? echo A
+More? echo B
+More? echo C
+More? echo Student Name: Juan Dela Cruz
+More? echo Student Name: Rizalino Jose
+More? echo Student Name: Olivero Andres
+More? echo 1
+More? echo 2
+More? echo 3
+More? echo Student Name: Rica Rafaela
+More? echo Student Name: Ancho Vie
+More? echo Student Name: Bago Ong
+More? ) > Students.txt
+
+C:\Users\sneyq\Downloads\OSC-LQ2>move Students.txt CS3A\Students
+        1 file(s) moved.
+
+C:\Users\sneyq\Downloads\OSC-LQ2>copy CS3A\Students\Students.txt CS3B\Students
+        1 file(s) copied.
+
+C:\Users\sneyq\Downloads\OSC-LQ2>copy CS3A\Students\Students.txt CS3C\Students
+        1 file(s) copied.
+
+C:\Users\sneyq\Downloads\OSC-LQ2>(
+More? echo A
+More? echo B
+More? echo C
+More? echo Student Name: Path Is
+More? echo Student Name: Suk Angi Locano
+More? echo Student Name: Papri Kha
+More? echo 1
+More? echo 2
+More? echo 3
+More? echo Student Name: Pam Inta
+More? echo Student Name: Coco Nate Oyli
+More? echo Student Name: Atsue Teh
+More? ) > CS3B\Students\Students.txt
+
+C:\Users\sneyq\Downloads\OSC-LQ2>(
+More? echo A
+More? echo B
+More? echo C
+More? echo Student Name: Path Is
+More? echo Student Name: Suk Angi Locano
+More? echo Student Name: Papri Kha
+More? echo 1
+More? echo 2
+More? echo 3
+More? echo Student Name: Pam Inta
+More? echo Student Name: Coco Nate QV11
+More? echo Student Name: Atsue Teh
+More? ) > CS3C\Students\Students.txt
+
+C:\Users\sneyq\Downloads\OSC-LQ2>echo Comparing Students.txt from CS3A and CS3C:
+Comparing Students.txt from CS3A and CS3C:
+
+C:\Users\sneyq\Downloads\OSC-LQ2>fc CS3A\Students\Students.txt CS3C\Students\Students.txt
+Comparing files CS3A\STUDENTS\Students.txt and CS3C\STUDENTS\STUDENTS.TXT
+***** CS3A\STUDENTS\Students.txt
+C
+Student Name: Juan Dela Cruz
+Student Name: Rizalino Jose
+Student Name: Olivero Andres
+1
+***** CS3C\STUDENTS\STUDENTS.TXT
+C
+Student Name: Path Is
+Student Name: Suk Angi Locano
+Student Name: Papri Kha
+1
+*****
+
+***** CS3A\STUDENTS\Students.txt
+3
+Student Name: Rica Rafaela
+Student Name: Ancho Vie
+Student Name: Bago Ong
+***** CS3C\STUDENTS\STUDENTS.TXT
+3
+Student Name: Pam Inta
+Student Name: Coco Nate QV11
+Student Name: Atsue Teh
+*****
+
+
+C:\Users\sneyq\Downloads\OSC-LQ2>echo.
+
+
+C:\Users\sneyq\Downloads\OSC-LQ2>echo Comparing Subjects.txt from CS3B and CS3C:
+Comparing Subjects.txt from CS3B and CS3C:
+
+C:\Users\sneyq\Downloads\OSC-LQ2>fc CS3B\Subjects\Subjects.txt CS3C\Subjects\Subjects.txt
+Comparing files CS3B\SUBJECTS\Subjects.txt and CS3C\SUBJECTS\SUBJECTS.TXT
+***** CS3B\SUBJECTS\Subjects.txt
+Subject Title: Communications and Networks
+Subject Instructor: Dr. April S. Evangelista
+1
+***** CS3C\SUBJECTS\SUBJECTS.TXT
+Subject Title: Communications and Networks
+Subject Instructor: Rovel Harold Cabatic
+1
+*****
+
+
+C:\Users\sneyq\Downloads\OSC-LQ2>echo.
+
+
+C:\Users\sneyq\Downloads\OSC-LQ2>echo All .txt files in the directory and subdirectories:
+All .txt files in the directory and subdirectories:
+
+C:\Users\sneyq\Downloads\OSC-LQ2>dir /s /b *.txt
+C:\Users\sneyq\Downloads\OSC-LQ2\CS3A\CS3_Adviser.txt
+C:\Users\sneyq\Downloads\OSC-LQ2\CS3A\Students\Students.txt
+C:\Users\sneyq\Downloads\OSC-LQ2\CS3A\Subjects\Subjects.txt
+C:\Users\sneyq\Downloads\OSC-LQ2\CS3B\CS3_Adviser.txt
+C:\Users\sneyq\Downloads\OSC-LQ2\CS3B\Students\Students.txt
+C:\Users\sneyq\Downloads\OSC-LQ2\CS3B\Subjects\Subjects.txt
+C:\Users\sneyq\Downloads\OSC-LQ2\CS3C\CS3_Adviser.txt
+C:\Users\sneyq\Downloads\OSC-LQ2\CS3C\Students\Students.txt
+C:\Users\sneyq\Downloads\OSC-LQ2\CS3C\Subjects\Subjects.txt
+
+C:\Users\sneyq\Downloads\OSC-LQ2>IF EXIST CS3A\Students\Students.txt (
+More? ren CS3A\Students\Students.txt cs3a_student.pdf echo The file Students.txt has been updated! IF EXIST CS3B\Students\Students.txt ( ren CS3B\Students\Students.txt cs3b_student.pdf echo The file Students.txt has been updated! if exist CS3C\Students\Students.txt ( ren CS3C\Students\Students.txt cs3c_student.pdf echo The file Students.txt has been updated! ) ELSE ( ren CS3C\Subjects\Subjects.txt cs3c_subjects.pdf echo The file Subjects.txt has been updated! )
+The syntax of the command is incorrect.
+
+C:\Users\sneyq\Downloads\OSC-LQ2>IF EXIST CS3A\Students\Students.txt (  renCS3A\Students\Students.txt cs3a_student.pdf echo The file Students.txt has been updated! IF EXIST CS3B\Students\Students.txt ( ren CS3B\Students\Students.txt cs3b_student.pdf echo The file Students.txt has been updated! if exist CS3C\Students\Students.txt ( ren CS3C\Students\Students.txt cs3c_student.pdf echo The file Students.txt has been updated! ) ELSE ( ren CS3C\Subjects\Subjects.txt cs3c_subjects.pdf echo The file Subjects.txt has been updated! )) ELSE ( ren CS3B\Subjects\Subjects.txt cs3b_subjects.pdf echo The file Subjects.txt has been updated! ) )
+
+C:\Users\sneyq\Downloads\OSC-LQ2>tree
+Folder PATH listing for volume Acer
+Volume serial number is 8419-A850
+C:.
+â”œâ”€â”€â”€CS3A
+â”‚   â”œâ”€â”€â”€Students
+â”‚   â””â”€â”€â”€Subjects
+â”œâ”€â”€â”€CS3B
+â”‚   â”œâ”€â”€â”€Students
+â”‚   â””â”€â”€â”€Subjects
+â””â”€â”€â”€CS3C
+    â”œâ”€â”€â”€Students
+    â””â”€â”€â”€Subjects
+
+C:\Users\sneyq\Downloads\OSC-LQ2>
